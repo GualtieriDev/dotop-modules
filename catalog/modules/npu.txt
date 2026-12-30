@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 npu 0.1.0 0c639319b0803f6a9b678916c7d3888e19a99437cda011b6f3bd01a65f559ddf NPU|NPU|How hard the AI chip of your PC works and the memory it uses, in its own graph. Without an NPU, it tells you|Cuánto trabaja el chip de IA de tu PC y la memoria que usa, con su propia gráfica. Si no tienes NPU, te lo dice
+aa1edd110be92f0bbb544a737ae2048342e72bfd34c6d86cf517704eead20e321869627e40f71c5e0a00aef5a0b6ff3a7b2cef37a76a9f5055a17d60f13ebde8

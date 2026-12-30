@@ -1,0 +1,37 @@
+DOTOP-PREVIEW/1 disk 0.1.0 633fbaedca74823de45628ac4f0862f238d0beb52ba5cdc56a5d526e116916ae
+f64263a0c1c8fbadcf25e93efd4b84aaa9fe8f22f99018f9d4a0f0b6beafd6fd168d527d1e30e00e9eba632e90c831258d41cccd231cd708d23011e5a921a4a6
+40 7
+link https://github.com/GualtieriDev/dotop-disk
+fill 0 0 40 7 0d131b
+at 2 1 6ebeff 0d131b ⣐⠬⢕⡪⠥⣂
+fill 26 1 1 1 3e6fd8
+at 27 1 e2eaf6 3e6fd8 sam    
+fill 34 1 6 1 a35dc1
+at 0 2 6ebeff 0d131b ⡐⡜⡵⡫⠕⠪⢝⢮⢣
+at 9 2 3c6896 0d131b ⢂
+at 13 2 34d399 0d131b ⣄
+at 17 2 34d399 0d131b ⢰⣿⣦
+at 22 2 34d399 0d131b ⣼⣆
+fill 26 2 8 1 3e6fd8
+fill 34 2 6 1 a35dc1
+at 0 3 3c6896 0d131b ⡱⡱⡱
+at 3 3 6ebeff 0d131b ⡁
+at 4 3 e2eaf6 0d131b ⢾⡷
+at 6 3 3c6896 0d131b ⢈⢎⢎⢎
+at 12 3 34d399 0d131b ⣼⣿⣆
+at 16 3 34d399 0d131b ⣠⣿⣿⣿⣿⣿⣿⣿
+fill 26 3 8 1 3e6fd8
+fill 34 3 3 1 cf557c
+fill 37 3 3 1 303a50
+at 0 4 3c6896 0d131b ⠡⢣⡳⣕⡢⢔⣪⢞⡜⠌
+at 12 4 34d399 0d131b ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+fill 26 4 5 1 16969b
+fill 31 4 3 1 e08a2b
+fill 34 4 3 1 cf557c
+fill 37 4 3 1 303a50
+at 2 5 3c6896 0d131b ⠩⢒⡪⢕⡒⠍
+at 12 5 8698b2 0d131b ↓ 124  ↑ 12
+fill 26 5 5 1 16969b
+fill 31 5 3 1 e08a2b
+fill 34 5 3 1 cf557c
+fill 37 5 3 1 303a50

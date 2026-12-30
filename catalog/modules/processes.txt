@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 processes 0.1.0 408f91a08ea82c42a24b20a0f7d096a465667c2c701f008794b85d93f227b71f Extra column|Columna extra|One more column in the list, to sort it by disk, GPU memory, NPU, connections, threads or handles|Una columna más en la lista, para ordenarla por disco, memoria de GPU, NPU, conexiones, hilos o identificadores
+fdd6aa196601fdcc2766ded19f79c2eeeb6c1c1cca651c814693e33ccb53162423dec60c2710d073e4d5bc70bb6ca726cddf957d49de4c26810b8ac4791f1023

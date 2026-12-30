@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 latency 0.1.0 15d18736fc5fb51a246ce76d8c6aed23e9e51ff389a5fff2c70be8ff51672eaa Latency|Latencia|How long your connection takes to answer and what gets lost: a ping per second to the router or the server you choose|Cuánto tarda en responder tu conexión y qué se pierde: un ping por segundo al router o al servidor que elijas
+38c0dd581ad8a2b7bc86e629190cf5f1c6e400183d74522345798ee2e275ab4d19f60c3abf7d9de3b891f01083d603abd78cf05c8cf2dcce5662c8c6816097d2

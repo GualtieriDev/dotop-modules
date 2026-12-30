@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 themes 0.1.0 5a579485fcb7cfad65d93770910a3eeba1ff8559778a3b16cb6df047d6b11993 Themes|Temas|Four more themes for all of dotop: Forest, Dusk, Frost, and Paper, which is light. Choose them in Colors|Cuatro temas más para todo dotop: Bosque, Ocaso, Escarcha y Papel, que es claro. Se eligen en Colores
+bd8e6c1f0d5a125135c4890b171316d8eec969db49dc165cc3211e3cd68501bf12d260c7589b298a0aa5bbd435f410e11831a5b55a8ac5891a11fae69538f15f

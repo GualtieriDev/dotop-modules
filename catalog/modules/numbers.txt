@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 numbers 0.1.0 ca995c61e3f4843847bbff2a05b6f7117766862a826dd016633b0dfe55fcbe5e BIGN|BIGN|The percentages of CPU, GPU and RAM in figures that you can read from afar, in eight styles.|Los porcentajes de CPU, GPU y RAM en cifras que se leen de lejos, con ocho estilos.
+d7ff4cb7aad314a5690811d21b8d5ddf414287b65c7e21d740ca8db3212227f7496f53d9961b4dd43ea5849d1045b207fa68313b5582d9217687297d9c3b837a

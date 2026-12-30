@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 battery 0.1.0 c73422aed8c47ebab58c92804b62583b15dc663f4f0ee0aab4a2dc8e4d9c3df5 Battery monitor|Monitor de batería|How long it will last, what it uses and how it ages. With the last 24 hours and its health, month by month|Cuánto le queda, cuánto gasta y cómo envejece. Con las últimas 24 horas y su salud, mes a mes
+1c6a8ec069076212488e3bd26773c9fbb6d6fdd1d3ee3ff7ae6bbc74f9c3ee05e0b560d9051400d0805fd4e7a43680a8dd8f342293ab6aa381f2b553e1979075

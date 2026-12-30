@@ -1,0 +1,95 @@
+DOTOP-PREVIEW/1 themes 0.1.0 dffecbf6049a2b97c393d22ec7ccf5a685a502a68fd14888dbbc5b5845e59eb6
+e75fdd46ddfde70120d4b57b5d6f17d0cb9d7c4f9e10c87d55da2bd0bd13aed2db4c0efe789f3f2d47bf631e73d6fc9134ddd8d0d6d7eab36f103ee8f831f598
+40 8
+link https://github.com/GualtieriDev/dotop-themes
+fill 0 0 40 8 0d131b
+fill 0 0 1 1 14201a
+at 1 0 9bd77a 14201a ━━━    ● 
+fill 10 0 1 1 21182d
+at 11 0 ff9e7a 21182d ━━━    ● 
+fill 20 0 1 1 242d39
+at 21 0 8ec7e6 242d39 ━━━    ● 
+fill 30 0 1 1 ebe6da
+at 31 0 8a4b1f ebe6da ━━━    ● 
+fill 0 1 10 1 0d1510
+fill 10 1 10 1 17101f
+fill 20 1 10 1 1b222c
+fill 30 1 10 1 f6f3ec
+fill 0 2 4 1 0d1510
+at 4 2 dcb262 0d1510 ⣿⣿    
+fill 10 2 7 1 17101f
+at 17 2 7a7ff0 17101f ⣿⣿ 
+fill 20 2 1 1 1b222c
+at 21 2 7fc4b8 1b222c ⣿⣿       
+fill 30 2 7 1 f6f3ec
+at 37 2 3f6fa8 f6f3ec ⣿⣿ 
+fill 0 3 4 1 0d1510
+at 4 3 dcb262 0d1510 ⣿⣿ 
+at 7 3 72c2a4 0d1510 ⣿⣿ 
+fill 10 3 1 1 17101f
+at 11 3 f0746a 17101f ⣿⣿    
+at 17 3 7a7ff0 17101f ⣿⣿ 
+fill 20 3 1 1 1b222c
+at 21 3 7fc4b8 1b222c ⣿⣿ 
+at 24 3 e8bd96 1b222c ⣿⣿    
+fill 30 3 4 1 f6f3ec
+at 34 3 b8642c f6f3ec ⣿⣿ 
+at 37 3 3f6fa8 f6f3ec ⣿⣿ 
+fill 0 4 1 1 0d1510
+at 1 4 5fbf77 0d1510 ⣿⣿ 
+at 4 4 dcb262 0d1510 ⣿⣿ 
+at 7 4 72c2a4 0d1510 ⣿⣿ 
+fill 10 4 1 1 17101f
+at 11 4 f0746a 17101f ⣿⣿    
+at 17 4 7a7ff0 17101f ⣿⣿ 
+fill 20 4 1 1 1b222c
+at 21 4 7fc4b8 1b222c ⣿⣿ 
+at 24 4 e8bd96 1b222c ⣿⣿ 
+at 27 4 7ea7dc 1b222c ⣿⣿ 
+fill 30 4 4 1 f6f3ec
+at 34 4 c17949 f6f3ec ⣿⣿ 
+at 37 4 5a83b2 f6f3ec ⣿⣿ 
+fill 0 5 1 1 0d1510
+at 1 5 4f9d62 0d1510 ⣿⣿ 
+at 4 5 b39352 0d1510 ⣿⣿ 
+at 7 5 5e9f86 0d1510 ⣿⣿ 
+fill 10 5 1 1 17101f
+at 11 5 c5605b 17101f ⣿⣿ 
+at 14 5 ba7eb9 17101f ⣿⣿ 
+at 17 5 6669c6 17101f ⣿⣿ 
+fill 20 5 1 1 1b222c
+at 21 5 6ba49c 1b222c ⣿⣿ 
+at 24 5 bf9e81 1b222c ⣿⣿ 
+at 27 5 6a8cb9 1b222c ⣿⣿ 
+fill 30 5 1 1 f6f3ec
+at 31 5 88af83 f6f3ec ⣿⣿ 
+at 34 5 ce966f f6f3ec ⣿⣿ 
+at 37 5 7f9dc0 f6f3ec ⣿⣿ 
+fill 0 6 1 1 0d1510
+at 1 6 3e7b4e 0d1510 ⠛⠛ 
+at 4 6 897341 0d1510 ⠛⠛ 
+at 7 6 4a7d69 0d1510 ⠛⠛ 
+fill 10 6 1 1 17101f
+at 11 6 994c4c 17101f ⠛⠛ 
+at 14 6 916393 17101f ⠛⠛ 
+at 17 6 52539c 17101f ⠛⠛ 
+fill 20 6 1 1 1b222c
+at 21 6 578380 1b222c ⠛⠛ 
+at 24 6 967f6c 1b222c ⠛⠛ 
+at 27 6 567296 1b222c ⠛⠛ 
+fill 30 6 1 1 f6f3ec
+at 31 6 98b993 f6f3ec ⠛⠛ 
+at 34 6 d4a482 f6f3ec ⠛⠛ 
+at 37 6 91aac7 f6f3ec ⠛⠛ 
+fill 0 7 1 1 0d1510
+at 1 7 e3eee2 0d1510 ━━━━ 
+at 6 7 31493b 0d1510 ━━  
+fill 10 7 1 1 17101f
+at 11 7 f3e8f2 17101f ━━━━ 
+at 16 7 4d3b61 17101f ━━  
+fill 20 7 1 1 1b222c
+at 21 7 e9eff6 1b222c ━━━━ 
+at 26 7 465567 1b222c ━━  
+fill 30 7 1 1 f6f3ec
+at 31 7 2e2a24 f6f3ec ━━━━ 
+at 36 7 c2b9a6 f6f3ec ━━  

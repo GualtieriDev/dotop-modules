@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 network 0.1.0 a42f17d0af20f96d2c08fb1853c7a84561747551140c1262c28a7c8614367cb1 Network|Red|What you download ↓ and upload ↑ each second, by Wi-Fi or cable. It counts the traffic and never reads what is in it|Lo que bajas ↓ y subes ↑ cada segundo, por wifi o por cable. Cuenta el tráfico, pero nunca mira su contenido
+38c05e052d7371b38dd927a288f5b7e595ca2ee618c11246dfeaad1a80fe4a2ddf39ba3614c50f13f029378dcd80f2a4df831b643219d2989e0bd6a1cda3f882

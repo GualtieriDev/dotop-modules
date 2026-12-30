@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 disk 0.1.0 d7a3f3b09bb08e819465a64fed37c9fd17398e2cba8836286f7c8164ba227987 Disk|Disco|↓ What it reads, ↑ what it writes, what is free, and a map of what fills each drive. It changes nothing|↓ Lo que lee, ↑ lo que escribe, cuánto queda libre y un mapa de qué llena cada unidad. No cambia nada
+9ec63fb47db756aa8e876ad673239c56237f910b9334c754dac84457730f661370705aac200284e023a687c38b491e7f8079c591ebcc4e5b0a5d81398bdea206

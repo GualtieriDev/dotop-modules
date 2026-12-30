@@ -1,0 +1,2 @@
+DOTOP-MODULE/1 memory 0.1.0 60017a2cd060bc2bdf6b3db2317a7ce0dee1f48ef040ef72845c788cdc6266ed Memory|Memoria|What the percentage of RAM does not explain: the memory that is committed, the cache and the compressed one|Lo que el porcentaje de RAM no explica: la memoria reservada, la caché y la que Windows comprime
+bad50ee5acb0d45ff2f0af6da54b93c8de47b304f0ca7d1f1630b281d7872dd7c73be6786f5fd347b008d21ae3d3a333014b5f308a569a204eb287d941287ffc
